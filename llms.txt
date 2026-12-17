@@ -1,0 +1,9 @@
+# UnlimitedBD Video Revision Diff
+
+> Compare versioned scene and audio fingerprints to verify a requested targeted correction without silently replacing unaffected sections.
+
+- [README](README.md): usage, example and limitations.
+- [Metadata](project-metadata.json): discovery and integration contract.
+- [Core](core.py): offline audit function.
+
+Compares caller-supplied digests of stable segments. Does not compute media fingerprints, prove perceptual equality or guarantee artistic improvement.

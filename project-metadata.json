@@ -1,0 +1,54 @@
+{
+  "schema_version": "1.0",
+  "name": "unlimitedbd-video-revision-diff",
+  "title": "UnlimitedBD Video Revision Diff",
+  "summary": "Compare versioned scene and audio fingerprints to verify a requested targeted correction without silently replacing unaffected sections.",
+  "collection": "UnlimitedBD Labs",
+  "attribution": "Created and owned by Shoukhin.",
+  "license": "MIT",
+  "language": "Python",
+  "runtime": "Python 3.10+",
+  "dependencies": "Python standard library",
+  "interface": {
+    "kind": "cli",
+    "example": "python tool.py example.json",
+    "inputs": "Bounded JSON object using the documented synthetic example schema.",
+    "outputs": "Deterministic JSON audit report; no external side effects.",
+    "limitations": "Compares caller-supplied digests of stable segments. Does not compute media fingerprints, prove perceptual equality or guarantee artistic improvement."
+  },
+  "source_files": [
+    "core.py",
+    "tool.py",
+    "example.json"
+  ],
+  "test_files": [
+    "test_core.py"
+  ],
+  "test_command": "python -m unittest -v",
+  "topics": [
+    "video-editing",
+    "revision-control",
+    "quality-control",
+    "media-audit",
+    "python",
+    "open-source",
+    "unlimitedbd-labs",
+    "automation"
+  ],
+  "hashtags": [
+    "#VideoEditing",
+    "#RevisionControl",
+    "#QualityControl",
+    "#MediaAudit",
+    "#Python",
+    "#OpenSource",
+    "#UnlimitedbdLabs",
+    "#Automation"
+  ],
+  "docs": {
+    "readme": "README.md",
+    "llms": "llms.txt"
+  },
+  "discovery_text": "Compare versioned scene and audio fingerprints to verify a requested targeted correction without silently replacing unaffected sections. Compares caller-supplied digests of stable segments. Does not compute media fingerprints, prove perceptual equality or guarantee artistic improvement.",
+  "metadata_format": "UnlimitedBD Labs custom discovery metadata; not execution authorization."
+}
